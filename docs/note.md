@@ -17,3 +17,5 @@ Run `decrypt` file just like any exec file. To run from project root directory:
 ```
 
 pyinstaller will also creates `build` folder and `decrypt.spec` file. They do not needed to run `decrypt` exec.
+
+If new version is developed, do not forget to create new release and upload binary in GitHub.
